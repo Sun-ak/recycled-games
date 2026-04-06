@@ -18,7 +18,7 @@
 :root {
   --nav-color: rgba(255, 255, 255, 0.905);  /* The default color of the main navmenu links */
   --nav-hover-color: #ffb800; /* Applied to main navmenu links when they are hovered over or active */
-  --nav-dropdown-background-color: #fffffff; /* Used as the background color for dropdown items that appear when hovering over primary navigation items */
+  --nav-dropdown-background-color: #ffffff ; /* Used as the background color for dropdown items that appear when hovering over primary navigation items */
   --nav-dropdown-color: #212529; /* Used for navigation links of the dropdown items in the navigation menu. */
   --nav-dropdown-hover-color: #ffb800; /* Similar to --nav-hover-color, this color is applied to dropdown navigation links when they are hovered over. */
 }
